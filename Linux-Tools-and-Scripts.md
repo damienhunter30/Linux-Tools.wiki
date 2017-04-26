@@ -1,0 +1,1 @@
+Welcome to the Linux-Tools wiki! This repository provides a collection of some simple scripts for installing software on Fedora (.rpm) and Debian (.deb) based systems. The purpose is to make life easier for System Administrators and Advanced Users, regardless of the distribution.
